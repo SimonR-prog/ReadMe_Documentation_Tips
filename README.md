@@ -108,3 +108,63 @@ Your code here
 ````
 
 To display it without syntax highlighting.
+
+<h2>Making lists and using html.</h2>
+
+You can use some html in markdown, like below we have a list of tasks. We can use <br> to create line breaks which makes it end up closer together and looks nicer than just putting the list line by line.
+
+<h3>With br:</h3>
+
+````markdown
+Exclude the default color themes from even showing. <br>
+Add our own color themes. <br>
+Add our own logo. <br>
+Make it work for light and dark mode. <br>
+````
+
+Exclude the default color themes from even showing. <br>
+Add our own color themes. <br>
+Add our own logo. <br>
+Make it work for light and dark mode. <br>
+
+<h3>Without br:</h3>
+
+````markdown
+Exclude the default color themes from even showing.
+Add our own color themes.
+
+Add our own logo.
+
+Make it work for light and dark mode.
+````
+
+Exclude the default color themes from even showing.
+Add our own color themes.
+
+Add our own logo.
+
+Make it work for light and dark mode.
+
+
+Without it, it either screws it up and adds it on the same line or you have an unneccesary gap between the lines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
