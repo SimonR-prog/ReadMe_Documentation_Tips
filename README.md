@@ -121,6 +121,7 @@ Add our own color themes. <br>
 Add our own logo. <br>
 Make it work for light and dark mode. <br>
 ````
+<h3>We get a list like this:</h3>
 
 Exclude the default color themes from even showing. <br>
 Add our own color themes. <br>
@@ -138,6 +139,8 @@ Add our own logo.
 Make it work for light and dark mode.
 ````
 
+<h3>Without it, it either screws it up and adds it on the same line or you have an unneccesary gap between the lines like this:</h3>
+
 Exclude the default color themes from even showing.
 Add our own color themes.
 
@@ -146,7 +149,7 @@ Add our own logo.
 Make it work for light and dark mode.
 
 
-Without it, it either screws it up and adds it on the same line or you have an unneccesary gap between the lines.
+
 
 
 
